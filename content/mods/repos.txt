@@ -242,3 +242,4 @@ Zxwmwmwm/Cosmix-LL-Android
 Zxwmwmwm/LeviRec-LL-Android
 Zxwmwmwm/Screen-Stretch-LL-Android
 Zxwmwmwm/ZxWorldoutline-LL-Android
+zhyion071/LegalBedrockCosmos-LL-ANDROID
