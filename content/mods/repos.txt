@@ -191,6 +191,7 @@ sh-ayu/LeviCurios
 sh-ayu/LootBeams
 sh-ayu/MotionBlur
 sh-ayu/Neat
+sh-ayu/PackPriorityOverride
 sh-ayu/RadialCommandMod
 sh-ayu/SmoothBoot
 sh-ayu/SoundRadar
