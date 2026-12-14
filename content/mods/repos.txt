@@ -37,6 +37,7 @@ dreamguxiang/DynamicLights
 dreamguxiang/Glacie-Release
 easybot-team/EasyBot-LeviLamina
 edshPC/PlayerRegister
+Electrocharge/Better-Third-Person
 engsr6982/FastMiner
 engsr6982/TeleportSystem
 Eragon327/LazyBedrockBreaker2
