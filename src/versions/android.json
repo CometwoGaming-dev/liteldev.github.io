@@ -11,6 +11,11 @@
       "beta": true
     },
     {
+      "code": 972607101,
+      "version": "1.26.71.1",
+      "beta": false
+    },
+    {
       "code": 972607026,
       "version": "1.26.70.26",
       "beta": true
